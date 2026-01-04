@@ -1,0 +1,44 @@
+
+.single-product {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+.single-product h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+
+.single-product-img {
+    width: 360px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 20px;
+}
+
+
+.price {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+
+.category {
+    color: #666;
+    margin-bottom: 14px;
+}
+
+
+.description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #333;
+    max-width: 800px;
+}
